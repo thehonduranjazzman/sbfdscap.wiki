@@ -1,4 +1,4 @@
-********Welcome. In this wiki I will keep track of the Capstone Project for the Foundations of Data Science course given by Spring Board.
+**Welcome.** In this wiki I will keep track of the Capstone Project for the Foundations of Data Science course given by Spring Board.
 
 Here are the questions to frame the Proposal.
 
