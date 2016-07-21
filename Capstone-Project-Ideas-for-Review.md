@@ -20,9 +20,10 @@ Idea 1: New Throw Back.
 
 Idea 2: Gender-benders
 * Problem: DJs trying to organize their collections and music recommendation systems trying to fine tune their playlists, have the need for a granular classification of tracks along the lines of a chosen genre ontology. Attention is given to fusion music, which tend not to fall within one genre or sub-genre. There is a need to create a classification system that identifies when tracks are beyond one genre/sub-genre type and fall into the fusion category and provide that category based on existing fusion tags.
-* Customer: The eclectic listener that wants to explore the cross pollination of genres/sub-genres.
+* Customer: The eclectic listener that wants to explore the cross pollination of genres/sub-genres. This will improve the music discovery experience.
 * Data: Use subset of [tagtraum](http://www.tagtraum.com/msd_genre_datasets.html) or/and [Top MAGD dataset](http://www.ifs.tuwien.ac.at/mir/msd/)
 * Approach: Model co-occurences to define a learned ontology with focus on fusion tags, then apply on a new data sets.
 * Deliverable: Fusion Discovery web app that allows input of 2 or more genres/sub-genres and provides fusion songs suggestions along with their tags.
 
 Idea 3: 
+*
