@@ -19,7 +19,7 @@ Idea 1: New Throw Back.
 -Ideally if new music/artists are evaluated the list will always update.
 * Literature : [1](https://www.fbi.h-da.de/fileadmin/personal/i.schestag/Allgemein/BertEWL11-msd.pdf)
 
-Idea 2: Gender-benders
+Idea 2: Genre-benders
 * Problem: DJs trying to organize their collections and music recommendation systems trying to fine tune their playlists, have the need for a granular classification of tracks along the lines of a chosen genre ontology. Attention is given to fusion music, which tend not to fall within one genre or sub-genre. There is a need to create a classification system that identifies when tracks are beyond one genre/sub-genre type and fall into the fusion category and provide that category based on existing fusion tags.
 * Customer: The eclectic listener that wants to explore the cross pollination of genres/sub-genres. This will improve the music discovery experience.
 * Data: Use subset of [tagtraum](http://www.tagtraum.com/msd_genre_datasets.html) or/and [Top MAGD dataset](http://www.ifs.tuwien.ac.at/mir/msd/)
