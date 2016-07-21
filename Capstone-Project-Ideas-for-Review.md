@@ -33,4 +33,4 @@ Idea 3: Getting it On
 * Data: Subset of the [Last.fm](http://labrosa.ee.columbia.edu/millionsong/lastfm) data set with some modifications as suggested [here.](https://arxiv.org/ftp/arxiv/papers/1506/1506.05012.pdf)
 * Approach: First develop a classifier to assign moods to songs. Tune assignment improve "Getting it On" mood prediction.
 * Deliverable: Application that can get track information from local or online music personal database, compare with available tags, and generate a playlist of music top ranked to match mood wanted.
-* [Literature](http://www.music-ir.org/archive/papers/JCDL2011_Improving_Mood_Classification.pdf)
+* Literature: [1](http://www.music-ir.org/archive/papers/JCDL2011_Improving_Mood_Classification.pdf)
