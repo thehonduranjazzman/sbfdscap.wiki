@@ -65,3 +65,6 @@ title
 track 7digitalid 
 track id
 year
+
+
+https://www.r-bloggers.com/my-new-r-package/
