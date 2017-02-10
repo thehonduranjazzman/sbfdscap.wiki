@@ -66,5 +66,12 @@ track 7digitalid
 track id
 year
 
-
+There is an R based Spotify API to extract information. 
 https://www.r-bloggers.com/my-new-r-package/
+
+The Echonest API for Analysis details the fields https://web.archive.org/web/20160528174915/http://developer.echonest.com/docs/v4/_static/AnalyzeDocumentation.pdf
+
+The Spotify API allows for the audio analysis
+https://developer.spotify.com/web-api/get-audio-analysis/
+
+get the genre labels and cluster the other features. then overlay label coloring and if possible add popularity and # of tracks growth (density increase) within the cluster section in the last year. This could point to an area of investment for labels or indie artists.
